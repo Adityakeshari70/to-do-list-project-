@@ -1,0 +1,130 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body{
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #f1f1f1;
+}
+
+.container{
+    width: 500px;
+    background-color: white;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+}
+
+/* Header */
+.nav{
+    height: 120px;
+    background: linear-gradient(135deg,#8b5cf6,#6d28d9);
+    padding: 25px;
+}
+
+/* Add Task Section */
+.add{
+    display: flex;
+    gap: 10px;
+    padding: 20px;
+    border-bottom: 1px solid #ddd;
+}
+
+.add input{
+    flex: 1;
+    padding: 12px 15px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    font-size: 16px;
+}
+
+.add input:focus{
+    outline: none;
+    border-color: #7c3aed;
+}
+
+.add button{
+    width: 50px;
+    border: none;
+    border-radius: 8px;
+    background-color: #7c3aed;
+    color: white;
+    font-size: 24px;
+    cursor: pointer;
+}
+
+.add button::before{
+    content: "+";
+}
+
+/* Status Tabs */
+.status{
+    display: flex;
+    gap: 25px;
+    padding: 18px 25px;
+    border-bottom: 1px solid #ddd;
+}
+
+.status span{
+    cursor: pointer;
+    color: gray;
+}
+/* used in javascript  */
+.all{
+    color: #7c3aed;
+    border-bottom: 2px solid #7c3aed;
+    padding-bottom: 4px;
+}
+.status
+
+
+/* /////////// */
+
+/* Task List */
+.task{
+    margin: 4px;
+    min-height: 220px;
+    padding: 20px 25px;
+    border-bottom: 1px solid #ddd;
+}
+
+.task-item{
+    display: flex;
+    align-items: center;
+    margin-top: 21px;
+    gap: 12px;
+    margin-left: 24px;
+    margin-bottom: 20px;
+    font-size: 20px;
+}
+
+.task-item input{
+    width: 20px;
+    height: 20px;
+}
+
+/* used in javascript  */
+
+/* .completed{
+    text-decoration: line-through;
+    color: gray;
+} */
+/* ///////////////// */
+/* Footer */
+.task-result{
+    display: flex;
+    justify-content: space-between;
+    padding: 18px 25px;
+    color: gray;
+    font-size: 14px;
+     cursor: pointer;
+}
+.hidden {
+    display: none;
+}
